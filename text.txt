@@ -1,0 +1,17 @@
+if winner == "A":
+        ball.dx = abs(INIT_DX)   # hacia la derecha (jugador B)
+    else:
+        ball.dx = -abs(INIT_DX)  # hacia la izquierda (jugador A)
+    ball.dy = INIT_DY
+
+    game_state = "running"
+    input_enabled = True
+
+
+
+
+game_state = "running"          # "running", "paused", "scoring"
+winner = None
+
+# Bandera que indica si aceptamos entradas de teclado
+input_enabled = True            # se pone a False durante "scoring"
